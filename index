@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>自動遷移中...</title>
+</head>
+<body>
+    <p>画面を切り替えています。しばらくお待ちください...</p>
+
+    <form id="autoForm" action="https://ticket.pia.jp/piasp/rsv/ukka/ukka26-04fcs.jsp" method="POST">
+        <input type="hidden" name="slcd" value="ukka26-04fcs">
+        <input type="hidden" name="acpt_no" value="OMEd7RwHBHkOgQF0">
+        <noscript>
+            <input type="submit" value="切り替わらない場合はこちらをクリックしてください">
+        </noscript>
+    </form>
+
+    <script>
+        // ページが読み込まれたら自動的にフォームを送信
+        window.onload = function() {
+            document.getElementById('autoForm').submit();
+        };
+    </script>
+</body>
+</html>
